@@ -1,0 +1,9 @@
+python-telegram-bot==21.3
+easyocr
+pytesseract
+pdf2image
+Pillow
+gTTS
+googletrans==4.0.0-rc1
+torch
+torchvision
